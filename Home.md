@@ -10,3 +10,7 @@
 ## Configuration
 
 * [YAML file](YAML File)
+
+## Run
+
+* [Run with Gradle](execution)
