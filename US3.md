@@ -15,6 +15,7 @@ The user must contain:
 
 Besides:
 
-* Email must be a valid accorting to a standard
-* Email should be unique and it is an User ID
+* Email must be a valid according to a standard
+* Email should be unique
+* Username should be unique
 * Password should be at least 8 characters long
