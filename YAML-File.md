@@ -29,4 +29,7 @@ spring:
 emailer:
   url: http://localhost:8081/emailer/
   path: message
+serverName: http://localhost:8080/
+  template:
+  register: register.ftl
 ```
