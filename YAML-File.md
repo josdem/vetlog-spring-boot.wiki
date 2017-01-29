@@ -26,4 +26,7 @@ spring:
     generateDdl: true
     hibernate:
       DdlAuto: create-drop
+emailer:
+  url: http://localhost:8081/emailer/
+  path: message
 ```
