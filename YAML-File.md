@@ -37,6 +37,17 @@ serverName: http://localhost:8080/
 If you are using `application.properties` instead you should use this structure:
 
 ```properties
+message=Hello World!
+spring.messages.basename=i18n/messages
+
+spring.datasource.url=jdbc:mysql://localhost:3306/vetlog_spring_boot
+spring.datasource.username=username
+spring.datasource.password=password
+spring.datasource.driver-class-name=com.mysql.jdbc.Driver
+
+spring.jpa.generate-ddl=true
+spring.jpa.hibernate.ddl-auto=create-drop
+
 emailer.url=http://jmailer.josdem.io/emailer/
 emailer.path=message
 template.register.name=register.ftl
