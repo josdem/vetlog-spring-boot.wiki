@@ -33,3 +33,15 @@ serverName: http://localhost:8080/
   template:
   register: register.ftl
 ```
+
+If you are using `application.properties` instead you should use this structure:
+
+```properties
+emailer.url=http://jmailer.josdem.io/emailer/
+emailer.path=message
+template.register.name=register.ftl
+template.register.path=recovery/activate/
+template.forgot.name=forgotPassword.ftl
+template.forgot.path=recovery/forgot/
+server.name=http://localhost:8080/
+```
