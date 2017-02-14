@@ -15,3 +15,7 @@
 ## Run
 
 * [Run with Gradle](execution)
+
+## Liquibase
+
+* [Configuration](Configuration)
