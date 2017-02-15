@@ -29,7 +29,7 @@ spring:
 emailer:
   url: http://localhost:8081/emailer/
   path: message
-serverName: http://localhost:8080/
+server: http://localhost:8080/
   template:
   register: register.ftl
 ```
@@ -54,5 +54,5 @@ template.register.name=register.ftl
 template.register.path=recovery/activate/
 template.forgot.name=forgotPassword.ftl
 template.forgot.path=recovery/forgot/
-server.name=http://localhost:8080/
+server=http://localhost:8080/
 ```
