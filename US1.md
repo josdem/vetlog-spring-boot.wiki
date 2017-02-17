@@ -1,6 +1,6 @@
 ### US1 Pet Registration
 
-**As a** vet, 
+**As a** user, 
 **I want** register my pet 
 **so that** I can get a pet records 
 
