@@ -25,7 +25,9 @@ spring:
   jpa:
     generateDdl: true
     hibernate:
-      DdlAuto: create-drop
+      DdlAuto: update
+  profiles:
+    include: development
 emailer:
   url: http://localhost:8081/emailer/
   path: message
@@ -46,7 +48,8 @@ spring.datasource.password=password
 spring.datasource.driver-class-name=com.mysql.jdbc.Driver
 
 spring.jpa.generate-ddl=true
-spring.jpa.hibernate.ddl-auto=create-drop
+spring.jpa.hibernate.ddl-auto=update
+spring.profiles.include: development
 
 emailer.url=http://jmailer.josdem.io/emailer/
 emailer.path=message
