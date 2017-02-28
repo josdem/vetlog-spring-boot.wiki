@@ -1,4 +1,4 @@
-### US2 Breed Caalog
+### US2 Breed Catalog
 
 **As a** vet, 
 **I want** register new breed 
