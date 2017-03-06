@@ -34,6 +34,7 @@ emailer:
 server: http://localhost:8080/
   template:
   register: register.ftl
+breedsByTypeUrl: http://localhost:8080/pet/list
 ```
 
 If you are using `application.properties` instead you should use this structure:
@@ -58,4 +59,5 @@ template.register.path=recovery/activate/
 template.forgot.name=forgotPassword.ftl
 template.forgot.path=recovery/forgot/
 server=http://localhost:8080/
+breedsByTypeUrl=http://localhost:8080/pet/list
 ```
