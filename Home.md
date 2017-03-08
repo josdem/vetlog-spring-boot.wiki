@@ -7,6 +7,7 @@
 * [US3 User registration](US3)
 * [US4 User validation](US4)
 * [US5 Link to recovery password](US5)
+* [US6 Pet log](US6)
 
 ## Configuration
 
