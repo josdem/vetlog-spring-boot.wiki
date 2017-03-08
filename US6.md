@@ -12,4 +12,5 @@ The pet record must contain:
 - Pet diagnosis 
 - Prescribed medications
 - Visit date
+- Vet's name
 
