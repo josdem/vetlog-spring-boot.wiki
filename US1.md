@@ -9,7 +9,7 @@
 The pet record must contain:
 
 - Pet name
-- Age in years
+- Birthdate 
 - Type (Cat, Dog, Bird, Roedent, Spider, Snake)
 - Breed (It should be catalog by type)
 - If it's dewormed
