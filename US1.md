@@ -15,6 +15,7 @@ The pet record must contain:
 - If it's dewormed
 - If it's sterilized
 - It it's vaccinated
+- Pet's image
 
 Besides: 
 
