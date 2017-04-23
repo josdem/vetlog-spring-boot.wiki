@@ -11,7 +11,7 @@
 
 ## Configuration
 
-* [YAML file](YAML File)
+* [YAML file](YAML-File)
 
 ## Run
 
