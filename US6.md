@@ -1,4 +1,4 @@
-### US6 Pet Registration
+### US6 Pet Log Registration
 
 **As a** pet owner, 
 **I want** register my pet log 
