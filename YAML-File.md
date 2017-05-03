@@ -40,7 +40,6 @@ breedsByTypeUrl: http://localhost:8080/pet/list
 If you are using `application.properties` instead you should use this structure:
 
 ```properties
-message=Hello World!
 spring.messages.basename=i18n/messages
 
 spring.datasource.url=jdbc:mysql://localhost:3306/vetlog_spring_boot
@@ -52,7 +51,7 @@ spring.jpa.generate-ddl=true
 spring.jpa.hibernate.ddl-auto=update
 spring.profiles.include=development
 
-emailer.url=http://jmailer.josdem.io/emailer/
+emailer.url=http://localhost:8081/emailer/
 emailer.path=message
 template.register.name=register.ftl
 template.register.path=recovery/activate/
