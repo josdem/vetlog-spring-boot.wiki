@@ -10,6 +10,7 @@
 * [US6 Pet log](US6)
 * [US7 List pets](US7)
 * [US8 List for Adoption](US8)
+* [US9 Add Adoption Pet Description](US9)
 
 ## Configuration
 
