@@ -1,4 +1,4 @@
-### US7 Listing pets
+### US8 Listing pets
 
 **As a** pet owner, 
 **I want** to list my pets
