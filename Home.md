@@ -9,6 +9,7 @@
 * [US5 Link to recovery password](US5)
 * [US6 Pet log](US6)
 * [US7 List pets](US7)
+* [US8 List for Adoption](US8)
 
 ## Configuration
 
