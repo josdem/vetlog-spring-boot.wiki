@@ -9,8 +9,9 @@
 * [US5 Link to recovery password](US5)
 * [US6 Pet log](US6)
 * [US7 List pets](US7)
-* [US8 List for Adoption](US8)
+* [US8 Listing my Pets and Select for Adoption](US8)
 * [US9 Add Adoption Pet Description](US9)
+* [US10 Listing Pets for Adoption](US10)
 
 ## Configuration
 
