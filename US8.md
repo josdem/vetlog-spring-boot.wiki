@@ -8,7 +8,7 @@
 
 Pet's list must contain:
 
-- Pet name
+- Pet's name
 - Birthdate
 - Breed (It should be catalog by type)
 - If it's dewormed
