@@ -8,7 +8,7 @@
 
 Pet's list must contain:
 
-- Pet name
+- Pet's name
 - Birthdate
 - Type (Cat, Dog, Bird, Roedent, Spider, Snake)
 - Breed (It should be catalog by type)
