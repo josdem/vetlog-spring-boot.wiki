@@ -13,6 +13,8 @@
 * [US9 Add Adoption Pet Description](US9)
 * [US10 Listing Pets for Adoption](US10)
 * [US11 Adopting a Pet](US11)
+* [US12 Listing pet logs](US12)
+
 
 ## Configuration
 
