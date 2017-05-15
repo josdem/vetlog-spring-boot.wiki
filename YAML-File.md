@@ -28,13 +28,29 @@ spring:
       DdlAuto: update
   profiles:
     include: development
+  messages:
+    basename: i18n/messages
+message: Hello Vetlog!
 emailer:
   url: http://localhost:8081/emailer/
   path: message
 server: http://localhost:8080/
-  template:
-  register: register.ftl
+template:
+  register:
+    name: register.ftl
+    path: recovery/activate/
+  forgot:
+    name: forgotPassword.ftl
+    path: recovery/forgot/
+  adoption:
+    name: adoption.ftl
 breedsByTypeUrl: http://localhost:8080/pet/list
+bucketDestination: josdem-vetlog-image
+awsImageUrl: https://s3-us-west-1.amazonaws.com/bucket_path
+aws:
+  key: key
+  secret: secret
+token: token
 ```
 
 If you are using `application.properties` instead you should use this structure:
