@@ -45,7 +45,7 @@ template:
   adoption:
     name: adoption.ftl
 breedsByTypeUrl: http://localhost:8080/pet/list
-bucketDestination: josdem-vetlog-image
+bucketDestination: bucket-name
 awsImageUrl: https://s3-us-west-1.amazonaws.com/bucket_path
 aws:
   key: key
