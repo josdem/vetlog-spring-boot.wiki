@@ -30,6 +30,10 @@ spring:
     include: development
   messages:
     basename: i18n/messages
+  http:
+    multipart:
+      max-file-size: 10Mb
+      max-request-size: 10Mb
 message: Hello Vetlog!
 emailer:
   url: http://localhost:8081/emailer/
