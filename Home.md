@@ -14,6 +14,7 @@
 * [US10 Listing Pets for Adoption](US10)
 * [US11 Adopting a Pet](US11)
 * [US12 Listing pet logs](US12)
+* [US13 Edit Pet Information](US13)
 
 
 ## Configuration
