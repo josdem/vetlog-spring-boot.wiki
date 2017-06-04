@@ -51,6 +51,7 @@ template:
 breedsByTypeUrl: http://localhost:8080/pet/list
 bucketDestination: bucket-name
 awsImageUrl: https://s3-us-west-1.amazonaws.com/bucket_path
+defaultImage: vetlog.png
 aws:
   key: key
   secret: secret
