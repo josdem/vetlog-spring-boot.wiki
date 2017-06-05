@@ -28,3 +28,7 @@
 ## Liquibase
 
 * [Configuration](Configuration)
+
+## Enhancement
+
+* [Suggestions](suggestions)
