@@ -9,5 +9,5 @@ gradle bootRun -Dspring.config.location=$HOME/.vetlog-spring-boot/application-de
 If you are using Windows
 
 ```bash
-gradle bootRun "-Dspring.config.location=$HOME/.vetlog-spring-boot/application-development.yml -Dflyway.user=username -Dflyway.password=password"
+gradle bootRun "-Dspring.config.location=$HOME/.vetlog-spring-boot/application-development.yml" "-Dflyway.user=username" "-Dflyway.password=password"
 ```
