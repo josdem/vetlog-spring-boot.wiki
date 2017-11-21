@@ -25,10 +25,6 @@
 
 * [Run with Gradle](execution)
 
-## Liquibase
-
-* [Configuration](Configuration)
-
 ## Enhancement
 
 * [Suggestions](suggestions)
