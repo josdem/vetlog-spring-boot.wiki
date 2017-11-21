@@ -57,27 +57,3 @@ aws:
   secret: secret
 token: token
 ```
-
-If you are using `application.properties` instead you should use this structure:
-
-```properties
-spring.messages.basename=i18n/messages
-
-spring.datasource.url=jdbc:mysql://localhost:3306/vetlog_spring_boot
-spring.datasource.username=username
-spring.datasource.password=password
-spring.datasource.driver-class-name=com.mysql.jdbc.Driver
-
-spring.jpa.generate-ddl=true
-spring.jpa.hibernate.ddl-auto=update
-spring.profiles.include=development
-
-emailer.url=http://localhost:8081/emailer/
-emailer.path=message
-template.register.name=register.ftl
-template.register.path=recovery/activate/
-template.forgot.name=forgotPassword.ftl
-template.forgot.path=recovery/forgot/
-server=http://localhost:8080/
-breedsByTypeUrl=http://localhost:8080/pet/list
-```
