@@ -56,4 +56,6 @@ aws:
   key: key
   secret: secret
 token: token
+management:
+  context-path: /actuator
 ```
