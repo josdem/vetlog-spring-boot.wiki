@@ -38,7 +38,7 @@ message: Hello Vetlog!
 emailer:
   url: http://localhost:8081/emailer/
   path: message
-server: http://localhost:8080/
+baseUrl: http://localhost:8080/
 template:
   register:
     name: register.ftl
