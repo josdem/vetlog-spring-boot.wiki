@@ -27,7 +27,7 @@
 
 ## ER Diagram
 
-* [ER Diagram](ER Diagram)
+* [ER Diagram](https://github.com/josdem/vetlog-spring-boot/wiki/ER-Driagram)
 
 ## Enhancement
 
