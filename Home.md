@@ -27,7 +27,7 @@
 
 ## ER Diagram
 
-* [ER Diagram](ER Driagram)
+* [ER Diagram](ER Diagram)
 
 ## Enhancement
 
