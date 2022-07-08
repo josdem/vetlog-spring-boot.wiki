@@ -25,6 +25,10 @@
 
 * [Run with Gradle](execution)
 
+## ER Diagram
+
+* [ER Diagram](ER Driagram)
+
 ## Enhancement
 
 * [Suggestions](suggestions)
