@@ -48,7 +48,7 @@ template:
     path: recovery/forgot/
   adoption:
     name: adoption.ftl
-breedsByTypeUrl: http://localhost:8080/pet/list
+breedsByTypeUrl: http://localhost:8080/breed/list
 bucketDestination: bucket-name
 awsImageUrl: https://s3-us-west-1.amazonaws.com/bucket_path
 defaultImage: vetlog.png
