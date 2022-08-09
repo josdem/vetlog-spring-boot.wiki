@@ -57,7 +57,7 @@ template:
     name: adoption.ftl
 breedsByTypeUrl: http://localhost:8080/breed/list
 bucket: vetlog-bucket
-gcpImageUrl: https://storage.googleapis.com/vetlog-bucket
+gcpImageUrl: https://storage.googleapis.com/vetlog-bucket/
 defaultImage: vetlog.png
 token: jmailer-user-token
 management:
