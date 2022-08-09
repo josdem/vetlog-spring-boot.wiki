@@ -42,7 +42,7 @@ spring:
       credentials:
         location: classpath:vetlog.json
 message: Hello Vetlog!
-emailer:
+jmailer:
   url: https://jmailer.josdem.io/emailer/
   path: message
 baseUrl: http://localhost:8080/
