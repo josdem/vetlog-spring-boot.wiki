@@ -45,7 +45,7 @@ message: Hello Vetlog!
 jmailer:
   url: https://jmailer.josdem.io/emailer/
   path: message
-baseUrl: http://localhost:8080/
+baseUrl: https://vetlog.org/
 template:
   register:
     name: register.ftl
