@@ -36,7 +36,7 @@ spring:
       max-request-size: 10Mb
 message: Hello Vetlog!
 emailer:
-  url: http://localhost:8081/emailer/
+  url: https://jmailer.josdem.io/emailer/
   path: message
 baseUrl: http://localhost:8080/
 template:
