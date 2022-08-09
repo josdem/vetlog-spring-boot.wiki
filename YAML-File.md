@@ -34,6 +34,13 @@ spring:
     multipart:
       max-file-size: 10Mb
       max-request-size: 10Mb
+  cloud:
+    gcp:
+      projectId: vetlog-357216
+      core:
+        enabled: true
+      credentials:
+        location: classpath:vetlog.json
 message: Hello Vetlog!
 emailer:
   url: https://jmailer.josdem.io/emailer/
@@ -49,8 +56,8 @@ template:
   adoption:
     name: adoption.ftl
 breedsByTypeUrl: http://localhost:8080/breed/list
-bucket: bucket-name
-gcpImageUrl: https://storage.googleapis.com/bucket_path
+bucket: vetlog-bucket
+gcpImageUrl: https://storage.googleapis.com/vetlog-bucket
 defaultImage: vetlog.png
 token: jmailer-user-token
 management:
