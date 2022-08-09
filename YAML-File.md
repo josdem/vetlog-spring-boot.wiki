@@ -52,7 +52,7 @@ breedsByTypeUrl: http://localhost:8080/breed/list
 bucket: bucket-name
 gcpImageUrl: https://storage.googleapis.com/bucket_path
 defaultImage: vetlog.png
-token: token
+token: jmailer-user-token
 management:
   context-path: /actuator
 ```
