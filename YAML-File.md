@@ -5,7 +5,7 @@ In your computer's home directory: `${home}`, create a directory called: `.vetlo
 ```yml
 spring:
   datasource:
-    url:  jdbc:mysql://localhost:3306/vetlog_spring_boot
+    url:  jdbc:mysql://localhost:3306/vetlog
     username:  username
     password:  password
     driverClassName: com.mysql.jdbc.Driver
