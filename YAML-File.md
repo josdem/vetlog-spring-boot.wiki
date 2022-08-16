@@ -55,7 +55,7 @@ template:
     path: recovery/forgot/
   adoption:
     name: adoption.ftl
-breedsByTypeUrl: http://localhost:8080/breed/list
+breedsByTypeUrl: https://vetlog.org/breed/list
 bucket: vetlog-bucket
 gcpImageUrl: https://storage.googleapis.com/vetlog-bucket/
 defaultImage: vetlog.png
