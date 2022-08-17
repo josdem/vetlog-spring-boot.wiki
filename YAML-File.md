@@ -30,10 +30,10 @@ spring:
     include: development
   messages:
     basename: i18n/messages
-  http:
+  servlet:
     multipart:
-      max-file-size: 10Mb
-      max-request-size: 10Mb
+      maxFileSize: 10MB
+      maxRequestSize: 10MB
   cloud:
     gcp:
       projectId: vetlog-357216
