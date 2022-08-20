@@ -15,6 +15,7 @@
 * [US11 Adopting a Pet](US11)
 * [US12 Listing pet logs](US12)
 * [US13 Edit Pet Information](US13)
+* [US14] Add vet profile(US14)
 
 
 ## Configuration
