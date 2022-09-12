@@ -9,6 +9,12 @@ gradle bootRun -Dspring.config.location=$HOME/.vetlog-spring-boot/application-de
 #### To run tests
 
 ```bash
+gradle test
+```
+
+#### To run a specific test
+
+```bash
 gradle test --tests ${testName}
 ```
 
