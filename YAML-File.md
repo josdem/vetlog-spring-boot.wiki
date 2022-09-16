@@ -1,6 +1,6 @@
 ### Configuration
 
-In your computer's home directory: `${home}`, create a directory called: `.vetlog-spring-boot` then inside create a file called `application-development.yml` with this content:
+In your computer's home directory: `${home}`, create a directory called: `.vetlog` then inside create a file called `application-development.yml` with this content:
 
 ```yml
 spring:
