@@ -9,13 +9,13 @@ gradle bootRun -Dspring.config.location=$HOME/.vetlog/application-development.ym
 #### To run tests
 
 ```bash
-gradle jacocoTestReport sonarqube test
+gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml jacocoTestReport sonarqube test
 ```
 
 #### To run a specific test
 
 ```bash
-gradle test --tests ${testName}
+gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml test --tests ${testName}
 ```
 
 where:
