@@ -3,13 +3,13 @@
 In order to run this project you need to execute this Gradle command:
 
 ```bash
-gradle bootRun -Dspring.config.location=$HOME/.vetlog/application-development.yml -Dflyway.user=username -Dflyway.password=password
+gradle bootRun -Dspring.config.location=$HOME/.vetlog/application-development.yml
 ```
 
 #### To run tests
 
 ```bash
-gradle test
+gradle jacocoTestReport sonarqube test
 ```
 
 #### To run a specific test
