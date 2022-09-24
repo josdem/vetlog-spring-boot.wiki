@@ -3,7 +3,7 @@
 In order to run this project you need to execute this Gradle command:
 
 ```bash
-gradle bootRun -Dspring.config.location=$HOME/.vetlog/application-development.yml
+gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml bootRun
 ```
 
 #### To run tests
