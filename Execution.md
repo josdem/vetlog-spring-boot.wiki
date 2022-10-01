@@ -3,6 +3,8 @@
 In order to run this project you need to execute this Gradle command:
 
 ```bash
+cd ${PROJECT_HOME}/src/main/resources/static/assets/servizi-dog-theme
+npm install
 gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml bootRun
 ```
 
