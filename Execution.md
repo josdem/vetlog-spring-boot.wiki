@@ -1,10 +1,15 @@
 ### To Run
 
-In order to run this project you need to execute this Gradle command:
+Make sure you have nodeJS dependencies:
 
 ```bash
 cd ${PROJECT_HOME}/src/main/resources/static/assets/servizi-dog-theme
 npm install
+```
+
+Then to run this project you need to execute this Gradle command:
+
+```bash
 gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml bootRun
 ```
 
