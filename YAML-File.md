@@ -56,7 +56,7 @@ template:
   adoption:
     name: adoption.ftl
 breedsByTypeUrl: https://vetlog.org/breed/list
-bucket: vetlog-bucket
+imageBucket: vetlog-bucket
 prescriptionBucket: prescription-bucket
 gcpUrl: https://storage.googleapis.com/
 defaultImage: vetlog.png
