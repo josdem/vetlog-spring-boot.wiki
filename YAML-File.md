@@ -59,7 +59,7 @@ breedsByTypeUrl: https://vetlog.org/breed/list
 imageBucket: vetlog-bucket
 prescriptionBucket: prescription-bucket
 gcpUrl: https://storage.googleapis.com/
-defaultImage: vetlog.png
+defaultImage: default-image.png
 token: jmailer-user-token
 management:
   context-path: /actuator
