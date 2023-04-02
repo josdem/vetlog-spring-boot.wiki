@@ -16,6 +16,7 @@
 * [US12 Listing pet logs](US12)
 * [US13 Edit Pet Information](US13)
 * [US14 Add vet profile](US14)
+* [US15 Delete a pet](US15)
 
 
 ## Configuration
