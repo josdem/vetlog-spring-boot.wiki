@@ -10,8 +10,12 @@ npm install
 Then to run this project you need to execute this Gradle command:
 
 ```bash
-gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml bootRun
+gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml -Dflyway.user=${username} -Dflyway.password=${password} bootRun
 ```
+
+where:
+- `${username}` is you MySQL vetlog database user
+- `${password}` is you MySQL vetlog database password
 
 #### To run tests
 
