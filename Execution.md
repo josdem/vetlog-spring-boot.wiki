@@ -18,7 +18,7 @@ where:
 - `${password}` is you MySQL vetlog database password
 
 
-**Note:** If is the first time you will create the database make sure to add this parameter `flyway.baselineOnMigrate=true`
+**Note:** If is the first time you will create the database make sure to add this parameter `-flyway.baselineOnMigrate=true`
 
 #### To run tests
 
