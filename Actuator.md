@@ -22,7 +22,7 @@ Expected output:
   "artifact": "vetlog-spring-boot",
   "name": "vetlog-spring-boot",
   "time": "${timeStamp}",
-  "version": ${currentVersion},
+  "version": "${currentVersion}",
   "group": "com.jos.dem.vetlog"
   }
 }
