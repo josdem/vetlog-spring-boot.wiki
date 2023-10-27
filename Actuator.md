@@ -18,12 +18,12 @@ Expected output:
 
 ```json
 {
-"build": {
-  "artifact": "vetlog-spring-boot",
-  "name": "vetlog-spring-boot",
-  "time": "${timeStamp}",
-  "version": "${currentVersion}",
-  "group": "com.jos.dem.vetlog"
+  "build": {
+    "artifact": "vetlog-spring-boot",
+    "name": "vetlog-spring-boot",
+    "time": "${timeStamp}",
+    "version": "${currentVersion}",
+    "group": "com.jos.dem.vetlog"
   }
 }
 ```
