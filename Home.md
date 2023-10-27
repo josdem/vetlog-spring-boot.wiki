@@ -34,3 +34,7 @@
 ## Enhancement
 
 * [Suggestions](suggestions)
+
+## Actuator
+
+* [Actuator](https://github.com/josdem/vetlog-spring-boot/wiki/Actuator)
