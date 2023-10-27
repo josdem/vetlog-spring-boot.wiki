@@ -62,5 +62,8 @@ gcpUrl: https://storage.googleapis.com/
 defaultImage: default-image.png
 token: jmailer-user-token
 management:
-  context-path: /actuator
+  endpoints:
+    web:
+      exposure:
+        include: "health,info"
 ```
