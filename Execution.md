@@ -10,7 +10,7 @@ npm install
 Then to run this project you need to execute this Gradle command:
 
 ```bash
-gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml -Dflyway.user=${username} -Dflyway.password=${password} bootRun
+./gradlew -Dspring.config.location=$HOME/.vetlog/application-development.yml -Dflyway.user=${username} -Dflyway.password=${password} bootRun
 ```
 
 where:
@@ -21,19 +21,19 @@ where:
 **Note:** If it will be the very first time you will create the database, make sure to run this command
 
 ```bash
-gradle -Dflyway.user=${username} -Dflyway.password=${password} -Dflyway.baselineOnMigrate=true flywayMigrate -i` 
+./gradlew -Dflyway.user=${username} -Dflyway.password=${password} -Dflyway.baselineOnMigrate=true flywayMigrate -i` 
 ```
 
 #### To run tests
 
 ```bash
-gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml jacocoTestReport sonarqube test
+./gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml jacocoTestReport test
 ```
 
 #### To run a specific test
 
 ```bash
-gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml test --tests ${testName}
+./gradlew -Dspring.config.location=$HOME/.vetlog/application-development.yml test --tests ${testName}
 ```
 
 where:
