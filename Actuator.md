@@ -23,7 +23,7 @@ Expected output:
     "name": "vetlog-spring-boot",
     "time": "${timeStamp}",
     "version": "${currentVersion}",
-    "group": "com.jos.dem.vetlog"
+    "group": "com.josdem.vetlog"
   }
 }
 ```
