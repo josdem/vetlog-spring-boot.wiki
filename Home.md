@@ -33,7 +33,7 @@
 
 ## Vaccination Program
 
-* [Vaciination Program](https://github.com/josdem/vetlog-spring-boot/wiki/Vaccination-Program)
+* [Vaccination Program](https://github.com/josdem/vetlog-spring-boot/wiki/Vaccination-Program)
 
 ## Enhancement
 
