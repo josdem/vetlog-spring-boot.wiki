@@ -1,3 +1,3 @@
 This is the vaccination program proposal for Dogs and Cats
 
-![Vaccination Groups](https://github.com/user-attachments/assets/f36dcbdd-8d87-48b9-8725-146711d77235)
+![Vaccination Groups](https://github.com/user-attachments/assets/ee154590-c3e5-4f8f-8695-386ec6146a45)
