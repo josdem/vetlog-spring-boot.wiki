@@ -21,7 +21,7 @@ where:
 **Note:** If it will be the very first time you will create the database, make sure to run this command
 
 ```bash
-./gradlew -Dflyway.user=${username} -Dflyway.password=${password} -Dflyway.baselineOnMigrate=true flywayMigrate -i` 
+./gradlew -Dflyway.user=${username} -Dflyway.password=${password} -Dflyway.baselineOnMigrate=true flywayMigrate -i
 ```
 
 #### To run tests
