@@ -27,7 +27,7 @@ where:
 #### To run tests
 
 ```bash
-./gradle -Dspring.config.location=$HOME/.vetlog/application-development.yml jacocoTestReport test
+./gradlew -Dspring.config.location=$HOME/.vetlog/application-development.yml jacocoTestReport test
 ```
 
 #### To run a specific test
