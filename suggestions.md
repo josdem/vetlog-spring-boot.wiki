@@ -15,6 +15,11 @@ Vaccinated, It really depends type of pet and kind of vaccine include dates as w
 3. [Add vaccination plan to the pet's list view](https://github.com/josdem/vetlog-spring-boot/issues/306)
 
 ### Proposal
-Add a field of short description… in order to add some behavioral or birth mark that doesn’t show in the picture
+Add a description to the pet's field so that we can add a behavioral or birth mark that doesn't show in the picture.
+### Resolution
+In analysis
+
+### Proposal
+This is a light suggestion, but since this project does not use a docker container for MySQL locally, it means that each developer has to prepare their own environment, and even if you consider introducing docker, which is easy to build and launch. It might be good.
 ### Resolution
 In analysis
