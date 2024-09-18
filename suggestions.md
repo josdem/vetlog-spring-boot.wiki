@@ -8,7 +8,7 @@ Deworming, we need to include a date.
 3. [Add vaccination plan to the pet's list view](https://github.com/josdem/vetlog-spring-boot/issues/306)
 
 ### Proposal
-Vaccinated, It really depends type of pet and kind of vaccine include dates as well
+Vaccinated: It depends on the type of pet and kind of vaccine, including dates as well
 ### Resolution
 1. [Vaccination Program](https://github.com/josdem/vetlog-spring-boot/wiki/Vaccination-Program) documentation
 2. [Create next vaccines for a pet based on its birthdate](https://github.com/josdem/vetlog-spring-boot/issues/305)
