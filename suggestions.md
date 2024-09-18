@@ -15,7 +15,7 @@ Vaccinated: It depends on the type of pet and kind of vaccine, including dates a
 3. [Add vaccination plan to the pet's list view](https://github.com/josdem/vetlog-spring-boot/issues/306)
 
 ### Proposal
-Add a description to the pet's field so that we can add a behavioral or birth mark that doesn't show in the picture.
+Add a description to the pet's field so that we can add a behavioral or birthmark that doesn't show in the picture.
 ### Resolution
 In analysis
 
