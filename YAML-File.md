@@ -60,6 +60,8 @@ prescriptionBucket: prescription-bucket
 gcpUrl: https://storage.googleapis.com/
 defaultImage: default-image.png
 token: jmailer-user-token
+countryCodes:
+  - "+countryCodeOne"
 management:
   endpoints:
     web:
