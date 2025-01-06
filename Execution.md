@@ -17,13 +17,6 @@ where:
 - `${username}` is you MySQL vetlog database user
 - `${password}` is you MySQL vetlog database password
 
-
-**Note:** If it will be the very first time you will create the database, make sure to run this command
-
-```bash
-./gradlew -Dflyway.user=${username} -Dflyway.password=${password} -Dflyway.baselineOnMigrate=true flywayMigrate -i
-```
-
 #### To run tests
 
 ```bash
