@@ -17,6 +17,7 @@
 * [US13 Edit Pet Information](US13)
 * [US14 Add vet profile](US14)
 * [US15 Delete a pet](US15)
+* [US16 Where is my pet](US16)
 
 
 ## Configuration
