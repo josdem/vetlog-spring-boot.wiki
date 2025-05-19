@@ -42,7 +42,7 @@ spring:
         location: classpath:vetlog.json
 message: Hello Vetlog!
 jmailer:
-  url: https://jmailer.josdem.io/emailer/
+  url: https://gmailer.josdem.io/emailer/
   path: message
 baseUrl: https://vetlog.org/
 template:
@@ -62,8 +62,8 @@ gcpUrl: https://storage.googleapis.com/
 defaultImage: default-image.png
 token: jmailer-user-token
 veterinarians:
-  - vet-1
-  - vet-2
+  - "vet-1"
+  - "vet-2"
 countryCodes:
   - "+countryCodeOne"
 management:
@@ -71,4 +71,10 @@ management:
     web:
       exposure:
         include: "health,info"
+google:
+  url: "https://www.googleapis.com/geolocation/v1/"
+  apiKey: ${GOOGLE_API_KEY}
+geolocation:
+  latitude: 19.3699467
+  longitude: -99.2231394
 ```
