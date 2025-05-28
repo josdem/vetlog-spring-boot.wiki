@@ -41,7 +41,7 @@ spring:
       credentials:
         location: classpath:vetlog.json
 message: Hello Vetlog!
-jmailer:
+gmailer:
   url: https://gmailer.josdem.io/emailer/
   path: message
 baseUrl: https://vetlog.org/
