@@ -55,6 +55,7 @@ template:
   adoption:
     name: adoption.ftl
   welcome: welcome.ftl
+  pullingUp: pullingUp.ftl
 breedsByTypeUrl: http://localhost:8080/breed/list
 imageBucket: vetlog-bucket
 prescriptionBucket: prescription-bucket
@@ -75,6 +76,6 @@ google:
   url: "https://www.googleapis.com/geolocation/v1/"
   apiKey: ${GOOGLE_API_KEY}
 geolocation:
-  latitude: 19.3699467
-  longitude: -99.2231394
+  latitude: 19.376699
+  longitude: -99.211900
 ```
