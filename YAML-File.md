@@ -62,6 +62,7 @@ prescriptionBucket: prescription-bucket
 gcpUrl: https://storage.googleapis.com/
 defaultImage: default-image.png
 token: jmailer-user-token
+geoToken: userToken
 veterinarians:
   - "vet-1"
   - "vet-2"
