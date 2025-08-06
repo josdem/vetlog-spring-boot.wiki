@@ -79,4 +79,7 @@ google:
 geolocation:
   latitude: 19.376699
   longitude: -99.211900
+server:
+  tomcat:
+    max-part-count: 50
 ```
