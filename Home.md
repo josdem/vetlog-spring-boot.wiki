@@ -43,3 +43,7 @@
 ## Actuator
 
 * [Actuator](https://github.com/josdem/vetlog-spring-boot/wiki/Actuator)
+
+## Compatibility
+
+* [Compatibility](Compatibility)
