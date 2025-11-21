@@ -4,3 +4,9 @@
 | `3.2.x` | `1.2.x` | `1.2.x` | `1.1.x` |`1.4.x` |
 
 Where `x` could be any version number
+
+### References
+- [Vetlog Backend](https://github.com/josdem/vetlog-backend)
+- [Vetlog Walker](https://github.com/josdem/vetlog-walker)
+- [Gmailer](https://github.com/josdem/gmailer-spring-boot)
+- [Vetlog Buddy](https://github.com/josdem/py-vetlog-buddy)
