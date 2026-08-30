@@ -22,4 +22,4 @@ In analysis
 ### Proposal
 This is a light suggestion, but since this project does not use a docker container for MySQL locally, it means that each developer has to prepare their own environment, and even if you consider introducing docker, which is easy to build and launch. It might be good.
 ### Resolution
-In analysis
+Docker support was added [here](https://github.com/josdem/vetlog-spring-boot/tree/main/docker)
